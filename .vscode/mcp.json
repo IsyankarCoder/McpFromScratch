@@ -1,0 +1,14 @@
+{
+	"servers": {
+		"my-mcp-server-demo-scrratch": {
+			"type": "stdio",
+			"command": "dotnet",
+			"args": [
+				"run",
+                "--project",
+				".\\McpFromScratch\\McpFromScratch.csproj"
+			]
+		}
+	},
+	"inputs": []
+}

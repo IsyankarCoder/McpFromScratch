@@ -1,0 +1,9 @@
+{
+    "chat.mcp.serverSampling": {
+        "McpFromScratch/.vscode/mcp.json: my-mcp-server-demo-scrratch": {
+            "allowedModels": [
+                "copilot/gpt-4.1"
+            ]
+        }
+    }
+}
